@@ -1,5 +1,3 @@
-import { useState } from "react";
-import { Dialog, DialogTrigger } from "@/components/ui/dialog";
 import {
   ArrowRight,
   ArrowUpRight,
@@ -8,7 +6,6 @@ import { NavLink } from "@/components/NavLink";
 import { eyeopenerFeature } from "@/data/mediaCoverage";
 import { publicAsset } from "@/lib/publicAsset";
 import { developmentFacts, developmentPriorities } from "@/data/development";
-import HeroFilm from "@/components/HeroFilm";
 import LungTechnologyExplainer from "@/components/LungTechnologyExplainer";
 import { CompanyCTA } from "@/components/CompanyCTA";
 import marsLogo from "@/assets/support/mars.svg";
@@ -19,9 +16,7 @@ import mitacsLogo from "@/assets/support/mitacs.svg";
 import baycrestLogo from "@/assets/support/baycrest.png";
 
 const Home = () => {
-  const [storyOpen, setStoryOpen] = useState(false);
   return (
-  <Dialog open={storyOpen} onOpenChange={setStoryOpen}>
   <div className="company-page">
     <section className="bg-[#071525] pt-[4.5rem] text-white" aria-labelledby="lung-heading">
       <h1 id="lung-heading" className="sr-only">Smart Lung Physio™ — Making Chest Percussion Measurable</h1>
@@ -39,11 +34,7 @@ const Home = () => {
           <NavLink to="/device" className="company-button bg-[#41d9d0] text-[#071525] hover:bg-white">
             Explore the Technology <ArrowRight className="h-4 w-4" aria-hidden="true" />
           </NavLink>
-          <DialogTrigger className="company-button border border-white/45 text-white hover:bg-white/10">
-            Watch Our Story · 39s
-          </DialogTrigger>
         </div>
-        <HeroFilm open={storyOpen} />
       </div>
       <a
         href={eyeopenerFeature.url}
@@ -215,7 +206,6 @@ const Home = () => {
       3D anatomy adapted from the <a className="underline" href="https://humanatlas.io/3d-reference-library">Human Reference Atlas</a> (K. Browne, H. Schlehlein et al., HuBMAP), based on Visible Human Male, U.S. National Library of Medicine, and <a className="underline" href="https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html">BodyParts3D</a>, © The Database Center for Life Science. Both modified under <a className="underline" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.
     </p>
   </div>
-  </Dialog>
 );
 };
 export default Home;
