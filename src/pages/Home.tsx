@@ -23,36 +23,25 @@ const Home = () => {
   return (
   <Dialog open={storyOpen} onOpenChange={setStoryOpen}>
   <div className="company-page">
-    <section className="bg-gradient-to-br from-[#f8fafc] via-white to-[#eaf2f7] pt-[4.5rem] text-slate-950">
-      <div className="company-container grid items-center gap-10 py-12 lg:grid-cols-[0.85fr_1.15fr] lg:gap-16 lg:py-12">
-        <div>
-          <p className="company-eyebrow !text-[#164d69]">
-            Atabazh Medical · Toronto, Canada
-          </p>
-          <h1 className="mt-5 max-w-xl text-[2.6rem] font-semibold leading-[1.12] tracking-[-0.04em] sm:text-5xl sm:leading-[1.1] xl:text-[3.65rem]">
-            Human-centred engineering for respiratory care
-          </h1>
-          <p className="company-lead mt-5 text-slate-600">
-            <strong className="font-semibold text-slate-950">
-              Smart Lung Physio™
-            </strong>{" "}
-            is an airway-clearance technology we are developing at Atabazh Medical, with input from caregivers and care teams.
-          </p>
-          <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
-            <NavLink
-              to="/device"
-              className="company-button bg-[#164d69] text-white hover:bg-[#103d56]"
-            >
-              Explore the Technology{" "}
-              <ArrowRight className="h-4 w-4" aria-hidden="true" />
-            </NavLink>
-            <DialogTrigger className="company-button border border-slate-300 bg-white text-[#164d69] hover:bg-[#edf4f8]">
-              Watch Our Story <span className="text-xs text-slate-500">· 39s</span>
-            </DialogTrigger>
-          </div>
-          <p className="mt-6 text-xs leading-5 text-slate-500">
-            Smart Lung Physio™ · Toronto, Canada
-          </p>
+    <section className="bg-[#071525] pt-[4.5rem] text-white" aria-labelledby="lung-heading">
+      <h1 id="lung-heading" className="sr-only">Smart Lung Physio™ — Making Chest Percussion Measurable</h1>
+      <iframe
+        title="Smart Lung Physio™ — interactive chest percussion illustration"
+        src={publicAsset("lung-v3/hero.html")}
+        className="block w-full border-0"
+        style={{ height: "clamp(540px, calc(100svh - 13rem), 900px)" }}
+      />
+      <div className="company-container flex flex-col gap-5 border-t border-white/15 py-6 lg:flex-row lg:items-center lg:justify-between">
+        <p className="max-w-xl text-base leading-relaxed text-slate-200">
+          Smart Lung Physio™ is an airway-clearance technology we are developing at Atabazh Medical, with input from caregivers and care teams.
+        </p>
+        <div className="flex shrink-0 flex-col gap-3 sm:flex-row">
+          <NavLink to="/device" className="company-button bg-[#41d9d0] text-[#071525] hover:bg-white">
+            Explore the Technology <ArrowRight className="h-4 w-4" aria-hidden="true" />
+          </NavLink>
+          <DialogTrigger className="company-button border border-white/45 text-white hover:bg-white/10">
+            Watch Our Story · 39s
+          </DialogTrigger>
         </div>
         <HeroFilm open={storyOpen} />
       </div>
@@ -222,6 +211,9 @@ const Home = () => {
       </div>
     </section>
     <CompanyCTA />
+    <p className="company-container py-5 text-xs leading-5 text-slate-600">
+      3D anatomy adapted from the <a className="underline" href="https://humanatlas.io/3d-reference-library">Human Reference Atlas</a> (K. Browne, H. Schlehlein et al., HuBMAP), based on Visible Human Male, U.S. National Library of Medicine, and <a className="underline" href="https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html">BodyParts3D</a>, © The Database Center for Life Science. Both modified under <a className="underline" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.
+    </p>
   </div>
   </Dialog>
 );

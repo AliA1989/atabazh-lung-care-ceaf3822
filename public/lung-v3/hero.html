@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Smart Lung Physio™</title>
+<link rel="stylesheet" href="./smart-lung-physio.css">
+<style>
+body{margin:0;background:#071525;color:white;font-family:system-ui,sans-serif}
+#fallback{position:absolute;inset:0;background:url(./poster-wide.webp) center/cover;display:grid;align-content:end;padding:5%;font-size:clamp(26px,4vw,58px)}
+@media(max-aspect-ratio:1/1){#fallback{background-image:url(./poster-tall.webp)}.slp-name{font-size:min(9vw,54px)}}
+@media(max-width:760px) and (min-aspect-ratio:1/1){.slp-note{bottom:65px;font-size:11px}.slp-name{font-size:4.7vw}}
+</style></head>
+<body><div id="fallback">Smart Lung Physio™</div><main id="hero"></main>
+<script type="module">
+import {createLungExperience} from "./smart-lung-physio.js";
+const hero=document.getElementById("hero");
+const player=createLungExperience(hero,{mode:"loop"});
+document.getElementById("fallback").remove();
+addEventListener("pagehide",e=>{if(!e.persisted)player.destroy()});
+</script></body></html>
