@@ -2,8 +2,8 @@ import { Toaster } from "@/components/ui/toaster";
 import { Toaster as Sonner } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
-import { lazy, Suspense } from "react";
-import { BrowserRouter, Routes, Route } from "react-router-dom";
+import { lazy, Suspense, useLayoutEffect } from "react";
+import { BrowserRouter, Routes, Route, useLocation, useNavigationType } from "react-router-dom";
 import Navigation from "./components/Navigation";
 import Footer from "./components/Footer";
 import PageLayout from "./components/PageLayout";
@@ -23,6 +23,15 @@ const NotFound = lazy(() => import("./pages/NotFound"));
 const queryClient = new QueryClient();
 const routerBase = import.meta.env.BASE_URL.replace(/\/$/, "") || "/";
 
+function RouteScroll() {
+  const { pathname, hash } = useLocation();
+  const navigation = useNavigationType();
+  useLayoutEffect(() => {
+    if (navigation !== "POP" && !hash) window.scrollTo(0, 0);
+  }, [pathname, hash, navigation]);
+  return null;
+}
+
 const App = () => (
   <QueryClientProvider client={queryClient}>
     <TooltipProvider>
@@ -30,6 +39,7 @@ const App = () => (
       <Sonner />
       <BrowserRouter basename={routerBase === "/" ? undefined : routerBase}>
         <RouteSeo />
+        <RouteScroll />
         <PageLayout>
           <div className="flex flex-col min-h-screen">
             <Navigation />

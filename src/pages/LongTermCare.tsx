@@ -197,25 +197,25 @@ const LongTermCare = () => {
         </div>
       </section>
 
-      <section className="border-t border-[#d2e4ea] bg-[#eaf2f7] px-5 py-20 text-slate-950 sm:px-8 lg:px-12 lg:py-24">
-        <ScrollReveal className="mx-auto grid max-w-7xl gap-8 md:grid-cols-[1fr_auto] md:items-end">
+      <section className="border-t border-white/10 bg-[#0b2236] px-5 py-20 text-white sm:px-8 lg:px-12 lg:py-24">
+        <ScrollReveal className="mx-auto grid max-w-7xl gap-8 xl:grid-cols-[1fr_auto] xl:items-end">
           <div>
-            <p className="text-xs font-bold uppercase tracking-[0.2em] text-[#164d69]">Next step</p>
-            <h2 className="mt-4 max-w-3xl text-3xl font-bold tracking-[-0.04em] text-slate-950 sm:text-4xl lg:text-[2.75rem]">
+            <p className="text-xs font-bold uppercase tracking-[0.2em] text-[#65e3da]">Next step</p>
+            <h2 className="mt-4 max-w-3xl text-3xl font-bold tracking-[-0.04em] text-white sm:text-4xl lg:text-[2.75rem]">
               Could it fit your LTC setting?
             </h2>
-            <p className="mt-5 max-w-2xl text-base leading-7 text-slate-600 sm:text-lg">
+            <p className="mt-5 max-w-2xl text-base leading-7 text-slate-200 sm:text-lg">
               Discuss workflow fit, staff demonstration, technical review, or pilot-readiness planning with Atabazh Medical.
             </p>
           </div>
           <div className="flex flex-col gap-3 sm:flex-row">
-            <Button asChild size="lg" className="h-auto rounded-xl bg-[#164d69] px-7 py-4 text-base font-semibold text-white hover:bg-[#103d56]">
+            <Button asChild size="lg" className="h-auto rounded-lg bg-[#41d9d0] px-6 py-3.5 text-sm font-semibold text-[#071525] hover:bg-white">
               <NavLink to="/contact" className="flex items-center gap-2">
                 Discuss a Pilot
                 <ArrowRight className="h-4 w-4" />
               </NavLink>
             </Button>
-            <Button asChild variant="outline" size="lg" className="h-auto rounded-xl border-[#bdd4dd] bg-white px-7 py-4 text-base text-[#164d69] hover:border-[#164d69] hover:bg-[#f8fafc] hover:text-[#103d56]">
+            <Button asChild variant="outline" size="lg" className="h-auto rounded-lg border-[#bdd4dd] bg-white px-6 py-3.5 text-sm text-[#164d69] hover:border-[#164d69] hover:bg-[#f8fafc] hover:text-[#103d56]">
               <NavLink to="/clinical-evidence">View Evidence & Development</NavLink>
             </Button>
           </div>

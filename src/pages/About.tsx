@@ -427,17 +427,14 @@ const About = () => {
       </section>
 
       {/* CTA */}
-      <section className="relative overflow-hidden border-t border-[#d2e4ea] bg-[#eaf2f7] px-5 py-20 sm:px-8 lg:px-12 lg:py-24">
-        <div className="absolute inset-0 bg-transparent" />
-        <div className="absolute left-10 top-10 h-64 w-64 rounded-full bg-[#c9e4ea]/50 blur-3xl" />
-        <div className="absolute bottom-10 right-10 h-80 w-80 rounded-full bg-white/60 blur-3xl" />
+      <section className="relative overflow-hidden border-t border-white/10 bg-[#0b2236] px-5 py-20 sm:px-8 lg:px-12 lg:py-24">
 
         <div className="container relative mx-auto max-w-4xl text-center">
           <ScrollReveal className="space-y-7">
-            <h2 className="text-3xl font-bold leading-tight tracking-[-0.04em] text-slate-950 md:text-4xl lg:text-[2.8rem]">
+            <h2 className="text-3xl font-bold leading-tight tracking-[-0.04em] text-white md:text-4xl lg:text-[2.8rem]">
               Build the next stage with Atabazh
             </h2>
-            <p className="mx-auto max-w-2xl text-lg leading-relaxed text-slate-600">
+            <p className="mx-auto max-w-2xl text-lg leading-relaxed text-slate-200">
               We welcome conversations about technology evaluation,
               supervised-care workflows, research collaboration, and
               commercialization.
@@ -446,7 +443,7 @@ const About = () => {
               <Button
                 asChild
                 size="lg"
-                className="h-auto rounded-xl bg-[#164d69] px-7 py-4 text-base font-semibold text-white transition hover:-translate-y-0.5 hover:bg-[#103d56] sm:px-8"
+                className="h-auto rounded-lg bg-[#41d9d0] px-6 py-3.5 text-sm font-semibold text-[#071525] hover:bg-white sm:px-8"
               >
                 <a
                   href={BOOKING_URL}
@@ -458,7 +455,7 @@ const About = () => {
                   <ArrowRight className="h-5 w-5" />
                 </a>
               </Button>
-              <p className="text-sm font-medium text-slate-600">
+              <p className="text-sm font-medium text-slate-200">
                 Contact:{" "}
                 <a
                   href="mailto:support@atabazh-med.com"

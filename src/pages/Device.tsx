@@ -1,3 +1,4 @@
+import LungTechnologyExplainer from "@/components/LungTechnologyExplainer";
 import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { NavLink } from "@/components/NavLink";
@@ -11,69 +12,25 @@ import { publicAsset } from "@/lib/publicAsset";
 const Device = () => {
   return (
     <div className="min-h-screen bg-[#f8fafc] text-slate-950">
-      {/* Hero Section - Master Design System */}
-      <section className="relative flex min-h-[42rem] items-center overflow-hidden border-b border-slate-200 bg-[#f8fafc] px-5 pb-20 pt-32 sm:px-8 lg:px-12">
-        {/* Soft blue gradient background */}
-        <div className="absolute inset-0 z-0 bg-[linear-gradient(rgba(15,23,42,0.035)_1px,transparent_1px),linear-gradient(90deg,rgba(15,23,42,0.035)_1px,transparent_1px)] bg-[size:64px_64px] [mask-image:linear-gradient(to_bottom,black,transparent_95%)]" />
-        
-        {/* Bold circular gradient accent */}
-        <div className="absolute right-[-12rem] top-10 z-0 hidden h-[34rem] w-[34rem] rounded-full bg-blue-100/70 blur-3xl lg:block">
-          <div className="absolute inset-0" />
-        </div>
-        
-        {/* Abstract wave pattern */}
-        <div className="hidden">
-          <svg className="absolute top-1/2 left-0 w-[200%] h-[400px] -translate-y-1/2 opacity-[0.06]" viewBox="0 0 1400 200" preserveAspectRatio="none">
-            <defs>
-              <linearGradient id="wave-gradient-device" x1="0%" y1="0%" x2="100%" y2="0%">
-                <stop offset="0%" stopColor="hsl(200, 80%, 50%)" stopOpacity="0" />
-                <stop offset="30%" stopColor="hsl(200, 80%, 60%)" stopOpacity="1" />
-                <stop offset="70%" stopColor="hsl(210, 85%, 55%)" stopOpacity="1" />
-                <stop offset="100%" stopColor="hsl(210, 80%, 50%)" stopOpacity="0" />
-              </linearGradient>
-            </defs>
-            <path d="M0,100 C200,60 400,140 600,100 C800,60 1000,140 1200,100 C1400,60 1600,140 1800,100" stroke="url(#wave-gradient-device)" strokeWidth="3" fill="none" />
-          </svg>
-        </div>
-        
-        <div className="relative z-10 mx-auto w-full max-w-7xl">
-          <div className="grid items-center gap-12 lg:grid-cols-[0.82fr_1.18fr] lg:gap-16">
+      <section className="relative overflow-hidden bg-[#071525] pb-14 pt-28 text-white lg:pb-20 lg:pt-36"
+        style={{ backgroundImage: "radial-gradient(ellipse at 76% 44%, #19435a 0%, #0b2236 38%, #071525 73%)" }}>
+        <div className="company-container">
+          <div className="grid items-center gap-10 lg:grid-cols-[1.08fr_0.92fr] lg:gap-16">
             <div className="space-y-6">
-            {/* Badge */}
-            <div className="inline-flex items-center gap-2.5 rounded-full border border-blue-200 bg-white/80 px-4 py-2.5 shadow-sm animate-fade-in">
-              <span className="h-1.5 w-1.5 rounded-full bg-blue-600" />
-              <span className="text-xs font-semibold uppercase tracking-[0.18em] text-[#164d69]">Physical airway-clearance device</span>
+              <p className="text-xs font-semibold uppercase tracking-[0.15em] text-[#65e3da]">Smart Lung Physio™</p>
+              <h1 className="text-4xl font-semibold leading-[1.09] tracking-[-0.04em] text-white sm:text-5xl lg:text-[3.6rem]">
+                Localized chest percussion, <span className="text-[#80e6dd]">guided by sensing</span>
+              </h1>
+              <p className="max-w-xl text-lg leading-relaxed text-slate-200">
+                We are developing a handheld airway-clearance device that combines mechanical chest percussion with contact sensing, orientation feedback and a connected caregiver interface.
+              </p>
+              <NavLink to="/contact" className="company-button bg-[#41d9d0] text-[#071525] hover:bg-white">
+                Request More Information <ArrowRight size={17} aria-hidden="true" />
+              </NavLink>
             </div>
-            
-            <h1 className="text-4xl font-semibold leading-[1.12] tracking-[-0.04em] text-slate-950 animate-fade-in md:text-5xl md:leading-[1.09] lg:text-[3.6rem]">
-              Smart Lung Physio™
-              <span className="mt-3 block text-[#164d69]">
-                Localized percussion, guided by sensing
-              </span>
-            </h1>
-            
-            <p className="max-w-2xl text-lg leading-relaxed text-slate-600 animate-fade-in md:text-xl">
-              We are developing a handheld airway-clearance device that combines localized mechanical chest percussion with contact sensing, orientation feedback and a connected caregiver interface.
-            </p>
-            
-            <div className="flex flex-col gap-5 pt-4 animate-fade-in sm:flex-row">
-              <Button 
-                asChild 
-                size="lg" 
-                className="group h-auto rounded-xl bg-[#164d69] px-7 py-4 text-base shadow-[0_14px_30px_-16px_rgba(29,78,216,0.7)] transition hover:-translate-y-0.5 hover:bg-[#103d56]"
-              >
-                <NavLink to="/contact" className="flex items-center gap-2">
-                  Request More Information
-                  <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />
-                </NavLink>
-              </Button>
-            </div>
-            </div>
-
-            <div className="animate-fade-in" style={{ animationDelay: "150ms" }}>
-              <div className="relative mx-auto w-full max-w-[30rem]">
-                <div className="pointer-events-none absolute -inset-8 -z-10 rounded-full bg-blue-100/80 blur-3xl" />
-                <div className="relative overflow-hidden rounded-[2rem] border-[8px] border-white bg-white shadow-[0_34px_90px_-42px_rgba(15,23,42,0.5)] ring-1 ring-slate-200">
+            <div>
+              <div className="relative mx-auto w-full max-w-[27rem]">
+                <div className="relative overflow-hidden rounded-3xl border border-white/20 shadow-2xl">
                   <div className="relative aspect-[4/5] overflow-hidden rounded-[1.5rem] bg-white">
                     <img
                       src={publicAsset("media/smart-lung-physio-device-hero.webp")}
@@ -82,7 +39,7 @@ const Device = () => {
                     />
                     <div className="absolute inset-x-0 bottom-0 border-t border-white/15 bg-[#0b1b2f]/95 px-4 py-3.5 text-white backdrop-blur-sm sm:px-5 sm:py-4">
                       <p className="text-xs font-semibold sm:text-sm">Based on our functional prototype</p>
-                      <p className="mt-1 text-[0.58rem] leading-relaxed text-slate-300 sm:text-[0.65rem]">
+                      <p className="mt-1 text-xs leading-relaxed text-slate-200">
                         Concept interface with sample values. Current prototype uses mains power.
                       </p>
                     </div>
@@ -93,11 +50,11 @@ const Device = () => {
           </div>
         </div>
         
-        {/* Bottom fade */}
-        <div className="pointer-events-none absolute inset-x-0 bottom-0 h-16 bg-gradient-to-t from-white/50 to-transparent" />
       </section>
 
       <DeviceProductShowcase />
+
+      <LungTechnologyExplainer layout="compact" />
 
       <DeviceMeasurementSection />
 
@@ -165,18 +122,18 @@ const Device = () => {
       </section>
 
       {/* CTA Section - Soft Blue Gradient */}
-      <section className="border-t border-[#d2e4ea] bg-[#eaf2f7] px-5 py-20 text-slate-950 sm:px-8 lg:px-12 lg:py-24">
+      <section className="border-t border-white/10 bg-[#0b2236] px-5 py-20 text-white sm:px-8 lg:px-12 lg:py-24">
         <div className="container mx-auto max-w-4xl space-y-8 text-center">
           <ScrollReveal>
-            <h2 className="text-3xl font-bold tracking-[-0.04em] text-slate-950 md:text-4xl lg:text-[2.75rem]">Discuss product fit for your care setting</h2>
-            <p className="mx-auto max-w-2xl text-lg leading-8 text-slate-600">
+            <h2 className="text-3xl font-bold tracking-[-0.04em] text-white md:text-4xl lg:text-[2.75rem]">Discuss product fit for your care setting</h2>
+            <p className="mx-auto max-w-2xl text-lg leading-8 text-slate-200">
               Talk with our team about clinical workflows, a possible pilot or a technical review.
             </p>
             <div className="flex flex-col sm:flex-row gap-5 justify-center pt-4">
               <Button 
                 asChild 
                 size="lg" 
-                className="h-auto rounded-xl bg-[#164d69] px-7 py-4 text-base font-semibold text-white transition hover:-translate-y-0.5 hover:bg-[#103d56]"
+                className="h-auto rounded-lg bg-[#41d9d0] px-6 py-3.5 text-sm font-semibold text-[#071525] hover:bg-white"
               >
                 <NavLink to="/contact" className="flex items-center gap-2">
                   Request More Information

@@ -6,7 +6,6 @@ import { NavLink } from "@/components/NavLink";
 import { eyeopenerFeature } from "@/data/mediaCoverage";
 import { publicAsset } from "@/lib/publicAsset";
 import { developmentFacts, developmentPriorities } from "@/data/development";
-import LungTechnologyExplainer from "@/components/LungTechnologyExplainer";
 import { CompanyCTA } from "@/components/CompanyCTA";
 import marsLogo from "@/assets/support/mars.svg";
 import ibzLogo from "@/assets/support/ibz.svg";
@@ -23,12 +22,11 @@ const Home = () => {
       <iframe
         title="Smart Lung Physio™ — interactive chest percussion illustration"
         src={publicAsset("lung-v3/hero.html")}
-        className="block w-full border-0"
-        style={{ height: "clamp(540px, calc(100svh - 13rem), 900px)" }}
+        className="slp-home-frame block w-full border-0"
       />
-      <div className="company-container flex flex-col gap-5 border-t border-white/15 py-6 lg:flex-row lg:items-center lg:justify-between">
-        <p className="max-w-xl text-base leading-relaxed text-slate-200">
-          Smart Lung Physio™ is an airway-clearance technology we are developing at Atabazh Medical, with input from caregivers and care teams.
+      <div className="company-container flex flex-col-reverse gap-4 border-t border-white/15 py-4 lg:py-6 lg:flex-row lg:items-center lg:justify-between">
+        <p className="max-w-2xl text-base leading-relaxed text-slate-200">
+          Atabazh Medical is developing Smart Lung Physio™ to guide chest percussion, with input from caregivers and care teams.
         </p>
         <div className="flex shrink-0 flex-col gap-3 sm:flex-row">
           <NavLink to="/device" className="company-button bg-[#41d9d0] text-[#071525] hover:bg-white">
@@ -36,37 +34,8 @@ const Home = () => {
           </NavLink>
         </div>
       </div>
-      <a
-        href={eyeopenerFeature.url}
-        target="_blank"
-        rel="noopener noreferrer"
-        className="block border-t border-slate-200 bg-white/90 transition-colors hover:bg-[#eaf2f7]"
-      >
-        <div className="company-container flex items-center gap-4 py-4">
-          <img
-            src={publicAsset("media/eyeopener-ali-smart-lung.jpg")}
-            alt=""
-            width={64}
-            height={44}
-            className="h-11 w-16 shrink-0 rounded object-cover"
-          />
-          <div className="min-w-0 flex-1 sm:flex sm:items-center sm:gap-5">
-            <span className="text-[11px] font-bold uppercase tracking-[0.15em] text-[#164d69]">
-              In the news · The Eyeopener
-            </span>
-            <span className="mt-1 block text-sm text-slate-900 sm:mt-0">
-              The story behind Smart Lung Physio™
-            </span>
-          </div>
-          <ArrowUpRight
-            className="h-5 w-5 shrink-0 text-[#164d69]"
-            aria-hidden="true"
-          />
-          <span className="sr-only">Read the article (opens in a new tab)</span>
-        </div>
-      </a>
+
     </section>
-    <div className="company-container py-5"><NavLink to="/clinical-evidence" className="inline-flex min-h-11 items-center gap-2 text-sm font-semibold text-[#164d69] underline underline-offset-4">Review Our Progress <ArrowRight size={16} aria-hidden="true" /></NavLink></div>
 
     <section
       aria-label="Development at a glance"
@@ -89,7 +58,6 @@ const Home = () => {
       </div>
     </section>
 
-    <LungTechnologyExplainer layout="compact" />
 
     <section className="company-section border-y border-slate-200 bg-[#f3f6f8]">
       <div className="company-container">
@@ -201,6 +169,35 @@ const Home = () => {
         </div>
       </div>
     </section>
+      <a
+        href={eyeopenerFeature.url}
+        target="_blank"
+        rel="noopener noreferrer"
+        className="block border-y border-slate-200 bg-white transition-colors hover:bg-[#eaf2f7]"
+      >
+        <div className="company-container flex items-center gap-4 py-4">
+          <img
+            src={publicAsset("media/eyeopener-ali-smart-lung.jpg")}
+            alt=""
+            width={64}
+            height={44}
+            className="h-11 w-16 shrink-0 rounded object-cover"
+          />
+          <div className="min-w-0 flex-1 sm:flex sm:items-center sm:gap-5">
+            <span className="text-[11px] font-bold uppercase tracking-[0.15em] text-[#164d69]">
+              In the news · The Eyeopener
+            </span>
+            <span className="mt-1 block text-sm text-slate-900 sm:mt-0">
+              The story behind Smart Lung Physio™
+            </span>
+          </div>
+          <ArrowUpRight
+            className="h-5 w-5 shrink-0 text-[#164d69]"
+            aria-hidden="true"
+          />
+          <span className="sr-only">Read the article (opens in a new tab)</span>
+        </div>
+      </a>
     <CompanyCTA />
     <p className="company-container py-5 text-xs leading-5 text-slate-600">
       3D anatomy adapted from the <a className="underline" href="https://humanatlas.io/3d-reference-library">Human Reference Atlas</a> (K. Browne, H. Schlehlein et al., HuBMAP), based on Visible Human Male, U.S. National Library of Medicine, and <a className="underline" href="https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html">BodyParts3D</a>, © The Database Center for Life Science. Both modified under <a className="underline" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.

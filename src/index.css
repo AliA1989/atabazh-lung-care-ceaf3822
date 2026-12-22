@@ -675,3 +675,10 @@
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
 }
+
+.slp-home-frame { height: clamp(460px, calc(100svh - 10rem), 900px); }
+@media (min-width: 1024px) {
+  .slp-home-frame { height: clamp(490px, calc(100svh - 12rem), 900px); }
+}
+.company-text-link { text-decoration-color: #309f9c; }
+.company-text-link:hover { color: #0a5761; }

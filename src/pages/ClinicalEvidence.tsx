@@ -171,7 +171,7 @@ const ClinicalEvidence = () => (
         </figure>
       </div>
     </section>
-    <section className="company-section bg-[#15384d] text-white">
+    <section className="company-section bg-[#0b2236] text-white">
       <div className="company-container">
         <p className="company-eyebrow !text-sky-300">Next development phase</p>
         <h2 className="company-heading mt-4">
