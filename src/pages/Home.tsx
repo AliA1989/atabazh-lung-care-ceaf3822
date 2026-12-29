@@ -1,7 +1,9 @@
 import {
   ArrowRight,
   ArrowUpRight,
+  Play,
 } from "lucide-react";
+import { Dialog, DialogContent, DialogDescription, DialogTitle, DialogTrigger } from "@/components/ui/dialog";
 import { NavLink } from "@/components/NavLink";
 import { eyeopenerFeature } from "@/data/mediaCoverage";
 import { publicAsset } from "@/lib/publicAsset";
@@ -32,6 +34,28 @@ const Home = () => {
           <NavLink to="/device" className="company-button bg-[#41d9d0] text-[#071525] hover:bg-white">
             Explore the Technology <ArrowRight className="h-4 w-4" aria-hidden="true" />
           </NavLink>
+          <Dialog>
+            <DialogTrigger asChild>
+              <button type="button" className="company-button border border-white/50 text-white hover:border-[#41d9d0] hover:text-[#41d9d0]">
+                <Play className="h-4 w-4" aria-hidden="true" />
+                Watch Film · 13 sec
+              </button>
+            </DialogTrigger>
+            <DialogContent className="w-[94vw] max-w-4xl gap-0 overflow-hidden rounded-lg border-white/20 bg-[#071525] p-0 text-white">
+              <DialogTitle className="px-5 py-4 pr-14 text-base">Smart Lung Physio™</DialogTitle>
+              <DialogDescription className="sr-only">
+                An illustrative film showing a woman breathing, an animation of the lungs and a design concept for a guided chest percussion device in development.
+              </DialogDescription>
+              <video
+                aria-label="Smart Lung Physio™ concept film"
+                className="aspect-video max-h-[calc(90dvh-4rem)] w-full bg-black object-contain"
+                src={publicAsset("media/smart-lung-physio-film.mp4")}
+                controls
+                playsInline
+                autoPlay
+              />
+            </DialogContent>
+          </Dialog>
         </div>
       </div>
 
