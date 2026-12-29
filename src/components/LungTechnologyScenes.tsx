@@ -270,9 +270,9 @@ export default function LungTechnologyScenes({
             <div className="lung-explainer__product-halo" aria-hidden="true" />
             <img
               className="lung-explainer__product"
-              src={publicAsset("media/smart-lung-scroll-render.webp")}
-              width={900}
-              height={1200}
+              src={publicAsset("media/slp-design.webp")}
+              width={1440}
+              height={1800}
               loading="lazy"
               decoding="async"
               alt="Smart Lung Physio device design concept with a handheld body and contact head"
