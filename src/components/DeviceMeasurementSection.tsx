@@ -57,18 +57,18 @@ const DeviceMeasurementSection = () => {
 
         <div className="grid items-stretch gap-8 lg:grid-cols-[1.05fr_0.95fr] lg:gap-10">
           <ScrollReveal>
-            <figure className="group relative h-full min-h-[30rem] overflow-hidden rounded-2xl border border-slate-200 bg-[#dddddd] shadow-sm sm:min-h-[36rem]">
+            <figure className="group relative h-full min-h-[30rem] overflow-hidden rounded-2xl border border-slate-200 bg-gradient-to-br from-[#edf6fb] to-[#aec7d7] shadow-sm sm:min-h-[36rem]">
               <img
-                src={publicAsset("media/smart-lung-physio-product-showcase-poster.webp")}
+                src={publicAsset("media/slp-design.webp")}
                 alt="Smart Lung Physio product visualization based on the functional prototype"
-                className="absolute inset-0 h-full w-full object-cover object-center transition duration-700 group-hover:scale-[1.025]"
+                className="absolute left-1/2 top-[35%] w-[162%] max-w-none -translate-x-1/2 -translate-y-[41%]"
                 loading="lazy"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-slate-950/75 via-transparent to-white/5" />
               <figcaption className="absolute inset-x-5 bottom-5 rounded-2xl border border-white/20 bg-slate-950/70 p-5 text-white shadow-xl backdrop-blur-xl sm:inset-x-7 sm:bottom-7 sm:p-6">
                 <p className="text-xs font-bold uppercase tracking-[0.2em] text-sky-300">Why separation matters</p>
                 <p className="mt-2 text-sm leading-6 text-slate-200 sm:text-base">
-                  Contact load, actuator motion, and mechanical output need distinct measurements and test conditions.
+                  The sample 20 N reading shows the steady force applied by the caregiver. Measuring the peak force of each tap requires a separate test.
                 </p>
               </figcaption>
             </figure>

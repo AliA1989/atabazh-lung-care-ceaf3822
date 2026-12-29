@@ -1,3 +1,4 @@
+import { ProductFilm } from "@/components/ProductFilm";
 import LungTechnologyExplainer from "@/components/LungTechnologyExplainer";
 import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
@@ -22,34 +23,30 @@ const Device = () => {
                 Localized chest percussion, <span className="text-[#80e6dd]">guided by sensing</span>
               </h1>
               <p className="max-w-xl text-lg leading-relaxed text-slate-200">
-                We are developing a handheld airway-clearance device that combines mechanical chest percussion with contact sensing, orientation feedback and a connected caregiver interface.
+                We’re developing Smart Lung Physio™ to help caregivers deliver chest percussion with feedback on how firmly they press and how they angle the device.
               </p>
-              <NavLink to="/contact" className="company-button bg-[#41d9d0] text-[#071525] hover:bg-white">
-                Request More Information <ArrowRight size={17} aria-hidden="true" />
-              </NavLink>
-            </div>
-            <div>
-              <div className="relative mx-auto w-full max-w-[27rem]">
-                <div className="relative overflow-hidden rounded-3xl border border-white/20 shadow-2xl">
-                  <div className="relative aspect-[4/5] overflow-hidden rounded-[1.5rem] bg-white">
-                    <img
-                      src={publicAsset("media/smart-lung-physio-device-hero.webp")}
-                      alt="Illustrative Smart Lung Physio physical device visualization based on the functional prototype"
-                      className="h-full w-full object-cover object-center"
-                    />
-                    <div className="absolute inset-x-0 bottom-0 border-t border-white/15 bg-[#0b1b2f]/95 px-4 py-3.5 text-white backdrop-blur-sm sm:px-5 sm:py-4">
-                      <p className="text-xs font-semibold sm:text-sm">Based on our functional prototype</p>
-                      <p className="mt-1 text-xs leading-relaxed text-slate-200">
-                        Concept interface with sample values. Current prototype uses mains power.
-                      </p>
-                    </div>
-                  </div>
-                </div>
+              <div className="flex flex-wrap items-center gap-3">
+                <NavLink to="/contact" className="company-button bg-[#41d9d0] text-[#071525] hover:bg-white">
+                  Request More Information <ArrowRight size={17} aria-hidden="true" />
+                </NavLink>
+                <ProductFilm />
               </div>
             </div>
+            <figure className="relative mx-auto w-full max-w-md">
+              <div className="absolute bottom-[12%] left-1/2 h-6 w-2/5 -translate-x-1/2 rounded-[50%] bg-cyan-200/20 blur-xl" />
+              <img
+                src={publicAsset("media/slp-design.webp")}
+                alt="Smart Lung Physio design concept with a dark grip, turquoise light ring and white contact base"
+                width={1440}
+                height={1800}
+                className="relative mx-auto h-[22rem] w-full object-contain drop-shadow-2xl sm:h-[30rem] lg:h-[32rem]"
+              />
+              <figcaption className="mx-auto max-w-xs text-center text-sm leading-6 text-slate-300">
+                Design concept with sample readings.<br />The working prototype uses mains power.
+              </figcaption>
+            </figure>
           </div>
         </div>
-        
       </section>
 
       <DeviceProductShowcase />
