@@ -41,9 +41,6 @@ const Device = () => {
                 height={1800}
                 className="relative mx-auto h-[22rem] w-full object-contain drop-shadow-2xl sm:h-[30rem] lg:h-[32rem]"
               />
-              <figcaption className="mx-auto max-w-xs text-center text-sm leading-6 text-slate-300">
-                Design concept with sample readings.<br />The working prototype uses mains power.
-              </figcaption>
             </figure>
           </div>
         </div>
